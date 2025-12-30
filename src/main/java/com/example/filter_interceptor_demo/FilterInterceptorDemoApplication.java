@@ -1,0 +1,13 @@
+package com.example.filter_interceptor_demo;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class FilterInterceptorDemoApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(FilterInterceptorDemoApplication.class, args);
+	}
+
+}
